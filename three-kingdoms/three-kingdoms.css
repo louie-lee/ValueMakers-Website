@@ -1,0 +1,156 @@
+/* 회귀 삼국지 소개 페이지 — 달밤의 남색, 금빛, 복사꽃 분홍 */
+:root {
+  --bg: #0f1a2c;
+  --bg-soft: #172740;
+  --bg-card: #1d3050;
+  --line: rgba(232, 200, 120, 0.22);
+  --ink: #f3ead8;
+  --ink-soft: #b3bdd0;
+  --gold: #e8c878;
+  --gold-deep: #c79a3c;
+  --peach: #f2a7b8;
+  --radius: 14px;
+  --radius-lg: 22px;
+  --shadow: 0 14px 34px rgba(0, 0, 0, 0.35);
+  --font: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+  --serif: 'Noto Serif KR', 'Nanum Myeongjo', Georgia, serif;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.75;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  -webkit-font-smoothing: antialiased;
+}
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--gold); }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+.pixel { image-rendering: pixelated; }
+
+/* ---------- 위 줄 ---------- */
+.tk-nav {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(15, 26, 44, 0.92);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+.tk-nav .wrap { display: flex; align-items: center; justify-content: space-between; padding-top: 10px; padding-bottom: 10px; }
+.tk-brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); font-weight: 800; font-size: 1.02rem; }
+.tk-brand img { width: 36px; height: 36px; border-radius: 9px; }
+.tk-nav-links { display: flex; align-items: center; gap: 22px; }
+.tk-nav-links a { text-decoration: none; color: var(--ink-soft); font-weight: 700; font-size: 0.92rem; }
+.tk-nav-links a:hover { color: var(--gold); }
+
+.btn {
+  display: inline-block; text-decoration: none; text-align: center;
+  background: linear-gradient(180deg, var(--gold), var(--gold-deep)); color: #23180a !important;
+  font-weight: 800; font-size: 1rem;
+  padding: 13px 28px; border-radius: 999px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+}
+.btn.small { padding: 8px 18px; font-size: 0.88rem; }
+.btn.ghost { background: transparent; color: var(--ink) !important; box-shadow: none; border: 2px solid var(--line); }
+.btn.ghost:hover { border-color: var(--gold); color: var(--gold) !important; }
+
+/* ---------- 첫 화면 ---------- */
+.hero { padding: 64px 0 48px; background: radial-gradient(900px 500px at 75% 20%, rgba(232, 200, 120, 0.10), transparent 70%); }
+.hero .wrap { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 44px; align-items: center; }
+.hero-kicker { color: var(--peach); font-weight: 800; font-size: 0.9rem; letter-spacing: 0.08em; margin-bottom: 14px; }
+.hero h1 { font-family: var(--serif); font-size: clamp(2rem, 4.6vw, 3.1rem); line-height: 1.25; font-weight: 900; letter-spacing: -0.01em; }
+.hero h1 em { font-style: normal; color: var(--gold); }
+.hero .lede { font-size: 1.1rem; color: var(--ink-soft); margin: 20px 0 26px; max-width: 34em; }
+.hero .lede strong { color: var(--ink); }
+.hero-ctas { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.soon { display: inline-block; border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; font-size: 0.85rem; font-weight: 700; color: var(--gold); }
+.hero-trust { display: flex; gap: 8px 20px; flex-wrap: wrap; margin-top: 24px; list-style: none; }
+.hero-trust li { font-size: 0.9rem; font-weight: 700; color: var(--ink-soft); }
+.hero-trust li::before { content: "✓ "; color: var(--gold); font-weight: 800; }
+.hero-shot { border-radius: var(--radius-lg); box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55); border: 1px solid var(--line); max-width: 310px; margin: 0 auto; }
+
+/* ---------- 묶음 ---------- */
+section { padding: 60px 0; }
+section.alt { background: var(--bg-soft); }
+.section-kicker { letter-spacing: 0.14em; font-size: 0.8rem; font-weight: 800; color: var(--peach); margin-bottom: 8px; }
+h2.section-title { font-family: var(--serif); font-size: clamp(1.5rem, 3vw, 2.1rem); font-weight: 900; margin-bottom: 12px; }
+.section-sub { color: var(--ink-soft); max-width: 44em; margin-bottom: 32px; font-size: 1.02rem; }
+.center { text-align: center; }
+.center .section-sub { margin-left: auto; margin-right: auto; }
+
+/* ---------- 한눈에 보기 ---------- */
+.facts { width: 100%; border-collapse: collapse; background: var(--bg-card); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
+.facts th, .facts td { text-align: left; padding: 13px 18px; border-bottom: 1px solid rgba(255, 255, 255, 0.07); vertical-align: top; font-size: 0.96rem; }
+.facts tr:last-child th, .facts tr:last-child td { border-bottom: 0; }
+.facts th { width: 9.5em; color: var(--gold); font-weight: 800; white-space: nowrap; }
+.facts td { color: var(--ink); }
+
+/* ---------- 전장 ---------- */
+.battle { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 36px; align-items: center; }
+.battle img { border-radius: var(--radius); border: 1px solid var(--line); box-shadow: var(--shadow); }
+.battle figcaption { font-size: 0.84rem; color: var(--ink-soft); margin-top: 10px; text-align: center; }
+.rules { list-style: none; display: grid; gap: 14px; }
+.rules li { background: var(--bg-card); border-radius: var(--radius); padding: 16px 18px; border-left: 3px solid var(--gold); }
+.rules h3 { font-size: 1.02rem; font-weight: 800; margin-bottom: 4px; }
+.rules p { font-size: 0.93rem; color: var(--ink-soft); }
+
+/* ---------- 특징 카드 ---------- */
+.grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.card { background: var(--bg-card); border-radius: var(--radius); padding: 24px 22px; box-shadow: var(--shadow); border: 1px solid rgba(255, 255, 255, 0.05); }
+.card .tag { display: inline-block; font-size: 0.74rem; font-weight: 800; letter-spacing: 0.08em; color: var(--gold); border: 1px solid var(--line); border-radius: 999px; padding: 3px 12px; margin-bottom: 12px; }
+.card h3 { font-size: 1.08rem; font-weight: 800; margin-bottom: 6px; }
+.card p { font-size: 0.92rem; color: var(--ink-soft); }
+
+/* ---------- 장수 ---------- */
+.roster { display: grid; grid-template-columns: repeat(8, 1fr); gap: 12px; }
+.roster figure { background: var(--bg-card); border-radius: 12px; overflow: hidden; border: 1px solid var(--line); text-align: center; }
+.roster img { width: 100%; aspect-ratio: 324 / 396; object-fit: cover; }
+.roster figcaption { padding: 7px 4px 9px; font-size: 0.88rem; font-weight: 800; line-height: 1.3; }
+.roster figcaption span { display: block; font-size: 0.74rem; font-weight: 600; color: var(--ink-soft); }
+.note { margin-top: 18px; font-size: 0.9rem; color: var(--ink-soft); }
+
+/* ---------- 이야기 ---------- */
+.story { max-width: 760px; margin: 0 auto; }
+.story blockquote { font-family: var(--serif); font-size: clamp(1.1rem, 2.2vw, 1.35rem); line-height: 1.9; border-left: 3px solid var(--peach); padding: 6px 0 6px 22px; margin-bottom: 22px; }
+.story p { color: var(--ink-soft); margin-bottom: 14px; }
+
+/* ---------- 묻고 답하기 ---------- */
+.faq { max-width: 780px; margin: 0 auto; }
+.faq details { background: var(--bg-card); border-radius: var(--radius); margin-bottom: 12px; padding: 4px 22px; border: 1px solid rgba(255, 255, 255, 0.05); }
+.faq summary { cursor: pointer; font-weight: 800; font-size: 1rem; padding: 15px 30px 15px 0; list-style: none; position: relative; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; position: absolute; right: 2px; top: 50%; transform: translateY(-50%); color: var(--gold); font-size: 1.4rem; }
+.faq details[open] summary::after { content: "–"; }
+.faq .faq-a { padding: 0 0 18px; color: var(--ink-soft); font-size: 0.96rem; }
+
+/* ---------- 맺음 ---------- */
+.cta-band { background: linear-gradient(160deg, #22395e, #172740); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 52px 28px; text-align: center; }
+.cta-band img.icon { width: 88px; height: 88px; border-radius: 20px; margin: 0 auto 18px; box-shadow: var(--shadow); }
+.cta-band h2 { font-family: var(--serif); font-size: clamp(1.5rem, 3vw, 2.1rem); font-weight: 900; margin-bottom: 10px; }
+.cta-band p { color: var(--ink-soft); max-width: 36em; margin: 0 auto 22px; }
+
+.tk-footer { padding: 48px 0 36px; color: var(--ink-soft); font-size: 0.9rem; }
+.tk-footer .cols { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 28px; margin-bottom: 30px; }
+.tk-footer h4 { font-size: 0.82rem; letter-spacing: 0.1em; color: var(--ink); margin-bottom: 10px; }
+.tk-footer ul { list-style: none; }
+.tk-footer li { margin-bottom: 7px; }
+.tk-footer a { color: var(--ink-soft); text-decoration: none; }
+.tk-footer a:hover { color: var(--gold); }
+.tk-footer .legal { border-top: 1px solid var(--line); padding-top: 20px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+
+/* ---------- 좁은 화면 ---------- */
+@media (max-width: 900px) {
+  .hero { padding-top: 40px; }
+  .hero .wrap { grid-template-columns: 1fr; gap: 32px; }
+  .hero-shot { max-width: 250px; }
+  .battle { grid-template-columns: 1fr; }
+  .grid3 { grid-template-columns: 1fr; }
+  .roster { grid-template-columns: repeat(4, 1fr); gap: 8px; }
+  .tk-footer .cols { grid-template-columns: 1fr; }
+  .tk-nav-links a.nav-plain { display: none; }
+  .facts th { width: 6.5em; white-space: normal; }
+  .facts th, .facts td { padding: 11px 12px; font-size: 0.92rem; }
+}
