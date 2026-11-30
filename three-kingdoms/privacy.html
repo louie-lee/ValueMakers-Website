@@ -45,7 +45,7 @@
         <tr><td>계정 연결<br>(이용자가 선택한 경우)</td><td>로그인 제공자(Apple · Google)가 전달하는 계정 식별자, 이메일 주소(Apple의 '이메일 가리기'를 쓰면 대리 주소), 게임 진행 기록</td><td>계약의 체결 · 이행<br>(개인정보 보호법 제15조 제1항 제4호)</td></tr>
         <tr><td>유료 상품 구매</td><td>앱 마켓이 전달하는 거래 식별자, 구매한 상품, 구매 일시 · 금액 · 통화, 구매 상태</td><td>계약의 이행, 법령상 의무<br>(같은 항 제2호 · 제4호)</td></tr>
         <tr><td>자동으로 생성 · 수집되는 정보</td><td>기기 정보(기종, 운영체제, 언어 · 지역 설정), 앱 버전, 임의로 생성된 앱 식별자, 서비스 이용 기록(화면 · 기능 이용, 진행 상황), 접속 일시, IP 주소, 오류 기록</td><td>회사의 정당한 이익(서비스 운영 · 개선 · 보안)<br>(같은 항 제6호)</td></tr>
-        <tr><td>광고</td><td>광고 식별자(ADID · IDFA), 광고 노출 · 반응 기록, IP 주소로 추정한 대략적 지역, 기기 정보</td><td>기본 광고: 계약의 이행 · 정당한 이익<br>맞춤형 광고: 이용자의 동의(기기 설정 또는 동의 창)</td></tr>
+        <tr><td>광고</td><td>광고 식별자(ADID · IDFA), 앱 세트 ID, 광고 노출 · 반응 기록(앱 실행, 탭, 동영상 시청), IP 주소로 추정한 대략적 지역, 기기 정보, 진단 정보(충돌 기록, 앱 실행 시간)</td><td>기본 광고: 계약의 이행 · 정당한 이익<br>맞춤형 광고: 이용자의 동의(기기 설정 또는 동의 창)</td></tr>
         <tr><td>광고 효과 측정</td><td>광고 식별자(iOS는 추적을 허용한 경우), 측정 도구가 만드는 임의 식별자, IP 주소, 기기 · 앱 정보, 앱 설치 · 실행 기록, 구매 기록(상품 · 금액 · 통화)</td><td>회사의 정당한 이익<br>광고 식별자: 이용자의 동의(기기 설정 또는 동의 창)</td></tr>
         <tr><td>문의</td><td>이메일 주소, 문의 내용, 이용자가 알려 준 계정 ID 등</td><td>계약의 이행, 정당한 이익</td></tr>
       </tbody>
@@ -100,7 +100,7 @@
         <tr><td>RevenueCat, Inc.<br>(compliance@revenuecat.com)</td><td>미국</td><td>계정 또는 앱 식별자, 거래 식별자, 구매 내역, 기기 정보</td><td>구매 확인 · 관리 · 복원</td></tr>
         <tr><td>Amplitude, Inc.<br>(privacy@amplitude.com)</td><td>미국</td><td>앱 식별자, 기기 정보, 서비스 이용 기록, IP 주소</td><td>이용 통계 분석</td></tr>
         <tr><td>Functional Software, Inc.<br>(compliance@sentry.io)</td><td>미국</td><td>오류 기록, 기기 정보, IP 주소</td><td>오류 확인과 수정</td></tr>
-        <tr><td>Google LLC 및 그 계열사<br>(googlekrsupport@google.com)</td><td>미국 등 Google 데이터 센터가 있는 국가</td><td>광고 식별자, 광고 노출 · 반응 기록, 기기 정보, IP 주소</td><td>광고의 제공과 측정</td><td>Google의 정책에 따름</td></tr>
+        <tr><td>Google LLC 및 그 계열사<br>(googlekrsupport@google.com)</td><td>미국 등 Google 데이터 센터가 있는 국가</td><td>광고 식별자, 앱 세트 ID, 광고 노출 · 반응 기록, 기기 정보, 진단 정보, IP 주소</td><td>광고의 제공과 측정</td><td>Google의 정책에 따름</td></tr>
         <tr><td>Meta Platforms, Inc.<br>(facebook.com/privacy/policy)</td><td>미국</td><td>광고 식별자, 임의 식별자, IP 주소, 기기 · 앱 정보, 앱 설치 · 실행 기록, 구매 기록</td><td>회사 게임 광고의 효과 측정과 게재 최적화</td><td>Meta의 정책에 따름</td></tr>
       </tbody>
     </table></div>
@@ -115,7 +115,7 @@
     <div class="tbl-wrap"><table>
       <thead><tr><th>광고 사업자</th><th>수집 방법</th><th>수집 항목</th><th>목적</th></tr></thead>
       <tbody>
-        <tr><td>Google LLC (Google AdMob) 및 그 광고 협력사</td><td>앱에 포함된 광고 SDK</td><td>광고 식별자, 광고 노출 · 반응 기록, 기기 정보, IP 주소로 추정한 대략적 지역</td><td>광고 표시, 빈도 제한, 성과 측정, 부정 방지, (동의한 경우) 맞춤형 광고</td></tr>
+        <tr><td>Google LLC (Google AdMob) 및 그 광고 협력사</td><td>앱에 포함된 광고 SDK</td><td>광고 식별자, 앱 세트 ID, 광고 노출 · 반응 기록, 기기 정보, 진단 정보, IP 주소로 추정한 대략적 지역</td><td>광고 표시, 빈도 제한, 성과 측정, 부정 방지, (동의한 경우) 맞춤형 광고</td></tr>
       </tbody>
     </table></div>
     <p>Google이 협력 앱에서 수집한 정보를 어떻게 쓰는지는 <a href="https://policies.google.com/technologies/partner-sites?hl=ko" rel="noopener">Google의 안내</a>에서 볼 수 있습니다.</p>
