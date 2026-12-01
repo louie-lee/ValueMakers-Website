@@ -66,6 +66,8 @@ a { color: var(--gold); }
 .hero .lede { font-size: 1.1rem; color: var(--ink-soft); margin: 20px 0 26px; max-width: 34em; }
 .hero .lede strong { color: var(--ink); }
 .hero-ctas { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.play-badge { display: inline-block; line-height: 0; }
+.play-badge img { height: 62px; width: auto; }
 .soon { display: inline-block; border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; font-size: 0.85rem; font-weight: 700; color: var(--gold); }
 .hero-trust { display: flex; gap: 8px 20px; flex-wrap: wrap; margin-top: 24px; list-style: none; }
 .hero-trust li { font-size: 0.9rem; font-weight: 700; color: var(--ink-soft); }
